@@ -62,7 +62,6 @@ openclaw gateway --verbose
 - [Sagar Tamang's Original Guide](https://sagartamang.com/blog/openclaw-on-android-termux)
 - [OpenClaw Documentation](https://github.com/openclaw/openclaw)
 - [Termux Wiki](https://wiki.termux.com/wiki/Main_Page)
-- [Node.js on Android](https://nodejs.org/en/docs/guides/nodejs-on-android/)
 
 ## Termux Controls & Tips
 
