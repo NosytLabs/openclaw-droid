@@ -1,21 +1,11 @@
-# OpenClaw Droid v5.2
+# OpenClaw Droid
 
-> **The Simplified Installer** based on [Sagar Tamang's Guide](https://sagartamang.com/blog/openclaw-on-android-termux).
+An installer that automates the steps in
+[Sagar Tamang's guide](https://sagartamang.com/blog/openclaw-on-android-termux)
+for running OpenClaw on Android: Termux + proot-distro Ubuntu (no root),
+Node.js 22, OpenClaw, and the guide's "Bionic Bypass" preload.
 
-This installer automates the exact steps from the "Bionic Bypass" guide to run OpenClaw on Android using Termux and Ubuntu.
-
-### 📺 Watch the Setup
-[![OpenClaw Droid Setup](https://img.youtube.com/vi/g5WMbLM1DYg/0.jpg)](https://www.youtube.com/watch?v=g5WMbLM1DYg)
-
-## Features
-
-- **Strict Adherence**: Follows the blog guide exactly (no extra wrappers or complex logic).
-- **Automated Setup**: Installs Node 22, OpenClaw, and the Bionic Bypass automatically.
-- **Zero Root**: Runs in Termux + proot-distro.
-
-## Keywords
-
-clawphone, moltbot android, clawdbot, ai agent phone
+Setup video: <https://www.youtube.com/watch?v=g5WMbLM1DYg>
 
 ## Installation
 
@@ -49,8 +39,8 @@ Run the configuration wizard to set up your Gateway, LLM Models, and Social Chan
 ```bash
 openclaw config
 ```
-*   **Gateway Bind**: MUST be `127.0.0.1` (Loopback).
-*   **Telegram Pairing**: Select "Telegram" in the menu. You will be prompted to enter your Bot Token and then given a pairing code/link to verify in your Telegram app.
+- **Gateway Bind**: MUST be `127.0.0.1` (Loopback).
+- **Telegram Pairing**: Select "Telegram" in the menu. You will be prompted to enter your Bot Token and then given a pairing code/link to verify in your Telegram app.
 
 **2. Start Gateway:**
 ```bash
